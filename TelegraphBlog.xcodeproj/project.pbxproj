@@ -1,0 +1,562 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		/* App Files */
+		APP001 /* TelegraphBlogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC001; };
+		
+		/* Models */
+		MOD001 /* Article.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC101; };
+		MOD002 /* AIModelConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC102; };
+		MOD003 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC103; };
+		MOD004 /* TelegraphModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC104; };
+		MOD006 /* ArticleFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC106; };
+		
+		/* Services */
+		SRV001 /* TelegraphService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC201; };
+		SRV002 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC202; };
+		SRV003 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC203; };
+		SRV004 /* ImportExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC204; };
+		SRV006 /* CatboxService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC206; };
+		SRV007 /* EncryptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC207; };
+		SRV008 /* FolderSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC208; };
+		
+		/* ViewModels */
+		VM001 /* ArticleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC301; };
+		VM002 /* EditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC302; };
+		VM003 /* AIAssistantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC303; };
+		VM004 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC304; };
+		
+		/* Views */
+		VW001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC401; };
+		VW002 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC402; };
+		VW003 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC403; };
+		VW004 /* MarkdownEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC404; };
+		VW005 /* MarkdownPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC405; };
+		VW006 /* AIAssistantPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC406; };
+		VW007 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC407; };
+		VW008 /* LocalizedRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC408; };
+		
+		/* Utils */
+		UT001 /* MarkdownParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC501; };
+		UT002 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC502; };
+		UT003 /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC503; };
+		
+		/* Resources */
+		RES001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AST001; };
+		RES002 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AST002; };
+		RES003 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = LOC001; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		PROD01 /* TelegraphBlog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TelegraphBlog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		
+		/* Source Files */
+		SRC001 /* TelegraphBlogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegraphBlogApp.swift; sourceTree = "<group>"; };
+		
+		SRC101 /* Article.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Article.swift; sourceTree = "<group>"; };
+		SRC102 /* AIModelConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIModelConfig.swift; sourceTree = "<group>"; };
+		SRC103 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		SRC104 /* TelegraphModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegraphModels.swift; sourceTree = "<group>"; };
+		SRC106 /* ArticleFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleFolder.swift; sourceTree = "<group>"; };
+		
+		SRC201 /* TelegraphService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegraphService.swift; sourceTree = "<group>"; };
+		SRC202 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		SRC203 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		SRC204 /* ImportExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportExportService.swift; sourceTree = "<group>"; };
+		SRC206 /* CatboxService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatboxService.swift; sourceTree = "<group>"; };
+		SRC207 /* EncryptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptionService.swift; sourceTree = "<group>"; };
+		SRC208 /* FolderSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderSyncCoordinator.swift; sourceTree = "<group>"; };
+		
+		SRC301 /* ArticleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleViewModel.swift; sourceTree = "<group>"; };
+		SRC302 /* EditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
+		SRC303 /* AIAssistantViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAssistantViewModel.swift; sourceTree = "<group>"; };
+		SRC304 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		
+		SRC401 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		SRC402 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		SRC403 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		SRC404 /* MarkdownEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownEditorView.swift; sourceTree = "<group>"; };
+		SRC405 /* MarkdownPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownPreviewView.swift; sourceTree = "<group>"; };
+		SRC406 /* AIAssistantPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIAssistantPanel.swift; sourceTree = "<group>"; };
+		SRC407 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		SRC408 /* LocalizedRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizedRootView.swift; sourceTree = "<group>"; };
+		
+		SRC501 /* MarkdownParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownParser.swift; sourceTree = "<group>"; };
+		SRC502 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		SRC503 /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationManager.swift; sourceTree = "<group>"; };
+		
+		AST001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AST002 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		LOC101 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		LOC102 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		
+		ENT001 /* TelegraphBlog.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TelegraphBlog.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXVariantGroup section */
+		LOC001 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				LOC101 /* en */,
+				LOC102 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FRM001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GRP000 = {
+			isa = PBXGroup;
+			children = (
+				GRP001 /* TelegraphBlog */,
+				GRP999 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GRP001 /* TelegraphBlog */ = {
+			isa = PBXGroup;
+			children = (
+				SRC001 /* TelegraphBlogApp.swift */,
+				GRP100 /* Models */,
+				GRP200 /* Services */,
+				GRP300 /* ViewModels */,
+				GRP400 /* Views */,
+				GRP500 /* Utils */,
+				LOC001 /* Localizable.strings */,
+				AST001 /* Assets.xcassets */,
+				ENT001 /* TelegraphBlog.entitlements */,
+				GRP600 /* Preview Content */,
+			);
+			path = TelegraphBlog;
+			sourceTree = "<group>";
+		};
+		GRP100 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				SRC101 /* Article.swift */,
+				SRC102 /* AIModelConfig.swift */,
+				SRC103 /* AppSettings.swift */,
+				SRC104 /* TelegraphModels.swift */,
+				SRC106 /* ArticleFolder.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GRP200 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				SRC201 /* TelegraphService.swift */,
+				SRC202 /* AIService.swift */,
+				SRC203 /* KeychainService.swift */,
+				SRC204 /* ImportExportService.swift */,
+				SRC206 /* CatboxService.swift */,
+				SRC207 /* EncryptionService.swift */,
+				SRC208 /* FolderSyncCoordinator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GRP300 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				SRC301 /* ArticleViewModel.swift */,
+				SRC302 /* EditorViewModel.swift */,
+				SRC303 /* AIAssistantViewModel.swift */,
+				SRC304 /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		GRP400 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				SRC401 /* ContentView.swift */,
+				SRC408 /* LocalizedRootView.swift */,
+				GRP410 /* Sidebar */,
+				GRP420 /* Editor */,
+				GRP430 /* AI */,
+				GRP440 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GRP410 /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				SRC402 /* SidebarView.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+		GRP420 /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				SRC403 /* EditorView.swift */,
+				SRC404 /* MarkdownEditorView.swift */,
+				SRC405 /* MarkdownPreviewView.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		GRP430 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				SRC406 /* AIAssistantPanel.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		GRP440 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				SRC407 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		GRP500 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				SRC501 /* MarkdownParser.swift */,
+				SRC502 /* Extensions.swift */,
+				SRC503 /* LocalizationManager.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		GRP600 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				AST002 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		GRP999 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD01 /* TelegraphBlog.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TGT001 /* TelegraphBlog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFG003 /* Build configuration list for PBXNativeTarget "TelegraphBlog" */;
+			buildPhases = (
+				SRC999 /* Sources */,
+				FRM001 /* Frameworks */,
+				RSC001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TelegraphBlog;
+			productName = TelegraphBlog;
+			productReference = PROD01 /* TelegraphBlog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PRJ001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TGT001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CFG001 /* Build configuration list for PBXProject "TelegraphBlog" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				zh-Hans,
+				Base,
+			);
+			mainGroup = GRP000;
+			productRefGroup = GRP999 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TGT001 /* TelegraphBlog */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RSC001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				RES001 /* Assets.xcassets in Resources */,
+				RES002 /* Preview Assets.xcassets in Resources */,
+				RES003 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRC999 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				APP001 /* TelegraphBlogApp.swift in Sources */,
+				MOD001 /* Article.swift in Sources */,
+				MOD002 /* AIModelConfig.swift in Sources */,
+				MOD003 /* AppSettings.swift in Sources */,
+				MOD004 /* TelegraphModels.swift in Sources */,
+				MOD006 /* ArticleFolder.swift in Sources */,
+				SRV001 /* TelegraphService.swift in Sources */,
+				SRV002 /* AIService.swift in Sources */,
+				SRV003 /* KeychainService.swift in Sources */,
+				SRV004 /* ImportExportService.swift in Sources */,
+				SRV006 /* CatboxService.swift in Sources */,
+				SRV007 /* EncryptionService.swift in Sources */,
+				SRV008 /* FolderSyncCoordinator.swift in Sources */,
+				VM001 /* ArticleViewModel.swift in Sources */,
+				VM002 /* EditorViewModel.swift in Sources */,
+				VM003 /* AIAssistantViewModel.swift in Sources */,
+				VM004 /* SettingsViewModel.swift in Sources */,
+				VW001 /* ContentView.swift in Sources */,
+				VW008 /* LocalizedRootView.swift in Sources */,
+				VW002 /* SidebarView.swift in Sources */,
+				VW003 /* EditorView.swift in Sources */,
+				VW004 /* MarkdownEditorView.swift in Sources */,
+				VW005 /* MarkdownPreviewView.swift in Sources */,
+				VW006 /* AIAssistantPanel.swift in Sources */,
+				VW007 /* SettingsView.swift in Sources */,
+				UT001 /* MarkdownParser.swift in Sources */,
+				UT002 /* Extensions.swift in Sources */,
+				UT003 /* LocalizationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFG101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFG102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CFG201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TelegraphBlog/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telegraphblog.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CFG202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TelegraphBlog/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.telegraphblog.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFG001 /* Build configuration list for PBXProject "TelegraphBlog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG101 /* Debug */,
+				CFG102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFG003 /* Build configuration list for PBXNativeTarget "TelegraphBlog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG201 /* Debug */,
+				CFG202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PRJ001 /* Project object */;
+}

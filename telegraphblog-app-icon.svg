@@ -1,0 +1,39 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TelegraphBlog App Icon Concept 2</title>
+  <desc id="desc">A bold notebook with a teal paper plane on a warm background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="80" x2="944" y2="944" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8F3ED"/>
+      <stop offset="1" stop-color="#EFE5D9"/>
+    </linearGradient>
+    <linearGradient id="book" x1="240" y1="180" x2="784" y2="844" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D2A38"/>
+      <stop offset="1" stop-color="#0F1A24"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="360" y1="420" x2="704" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63E2D6"/>
+      <stop offset="1" stop-color="#18A6A0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <rect x="230" y="180" width="564" height="684" rx="72" fill="url(#book)"/>
+  <rect x="230" y="180" width="96" height="684" rx="72" fill="#243649"/>
+
+  <path d="M 330 260 L 760 260" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 330 340 L 760 340" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 330 420 L 760 420" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 330 500 L 760 500" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 330 580 L 760 580" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 330 660 L 760 660" stroke="#31465E" stroke-width="14" stroke-linecap="round"/>
+
+  <path d="M 352 520 L 704 420 L 568 520 L 704 624 Z" fill="#081018" opacity="0.28"/>
+  <path d="M 344 508 L 704 420 L 552 520 Z" fill="url(#plane)"/>
+  <path d="M 344 508 L 704 624 L 552 520 Z" fill="#44CBC4"/>
+  <path d="M 552 520 L 704 420" stroke="#0B6D68" stroke-width="6" stroke-linecap="round"/>
+
+  <circle cx="278" cy="300" r="12" fill="#0F1A24" stroke="#4B6075" stroke-width="6"/>
+  <circle cx="278" cy="440" r="12" fill="#0F1A24" stroke="#4B6075" stroke-width="6"/>
+  <circle cx="278" cy="580" r="12" fill="#0F1A24" stroke="#4B6075" stroke-width="6"/>
+  <circle cx="278" cy="720" r="12" fill="#0F1A24" stroke="#4B6075" stroke-width="6"/>
+</svg>

@@ -1,0 +1,8 @@
+.firecrawl
+build/
+dist/
+.DS_Store
+**/.DS_Store
+*.xcuserstate
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
